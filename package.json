@@ -1,0 +1,10 @@
+{
+  "name": "create-meeting-summary-skill",
+  "version": "1.0.0",
+  "description": "회의록 요약 Skill 생성기",
+  "license": "MIT",
+  "bin": {
+    "create-meeting-summary-skill": "./index.js"
+  },
+  "files": ["SKILL.md", "scripts", "references", "index.js"]
+}
